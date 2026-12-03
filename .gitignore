@@ -1,0 +1,5 @@
+*.log
+*.tmp
+temp/
+tracked-demo.txt
+test.txt
